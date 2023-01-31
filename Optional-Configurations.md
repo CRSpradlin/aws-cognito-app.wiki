@@ -1,5 +1,3 @@
-# Optional Configurations
-
 ## Support Email Integration
 While the AWS Cognito Application is able to handle a variety of errors and report those errors through the API Gateway responses properly, there are instances of unexpected errors which require additional attention and context. These errors can be sent through a Simple E-Mail Service to email developers of these unexpected errors and exceptions. To configure terraform to build these componets and to have compute infrastructure pieces annouce via email of unexpected errors you can enable this feature. This feature will create a subcomponet within the logging module of any Lambda Function which is created to stream logging events to a subscription filter. The filter is created to identify unhandled exceptions and raise them with any additional context to an email configured by the developer.
 
