@@ -1,4 +1,3 @@
-# Infrastructure
 The AWS Cognito Application is an application built and ran within the Amazon Web Services Cloud Service Platform. To minimize running and maintenance costs, infrastructure is written as code alongside computational logic code ran on the defined infrastructure through use of Terraform. 
 
 Below is a graphical overview of the AWS Cognito Application within its `app/messenger` form:
