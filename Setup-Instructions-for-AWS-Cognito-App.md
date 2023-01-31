@@ -1,4 +1,3 @@
-# Setup Instructions for AWS Cognito App
 This page is used for developers to learn how to setup and start their own instance of the AWS Cognito Application. This guide is mainly used to setup the `app/messenger` version of the AWS Cognito App but the principals and general understanding of the instructions can be used to build and use other branches of the code.
 
 ## Steps Overview
