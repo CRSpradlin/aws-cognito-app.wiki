@@ -3,7 +3,7 @@ The AWS Cognito Application is an application built and ran within the Amazon We
 Below is a graphical overview of the AWS Cognito Application within its `app/messenger` form:
 > Click on the image to navigate to an interactive version of the architecture diagram.
  
-[![MessengerAppDiagram](https://github.com/CRSpradlin/aws-cognito-app/wiki/media/images/MessengerAppDiagram.drawio.png)](https://crspradlin.github.io/aws-cognito-app/)
+[![MessengerAppDiagram](https://github.com/CRSpradlin/aws-cognito-app/wiki/media/images/MessengerAppDiagram-Main.drawio.png)](https://crspradlin.github.io/aws-cognito-app/)
 
 The main infrastructure componets are as follows:
 
